@@ -28,10 +28,9 @@ NB: The primary keys are the smallest indivisible values in the dimension table;
 
 ![products](https://user-images.githubusercontent.com/123817356/221174239-379e4a51-d201-4d72-98ae-9ff70cc22e5a.jpg)
 
-![fact table](https://user-images.githubusercontent.com/12381
+![fact table](https://user-images.githubusercontent.com/123817356/221177930-c58c30c3-f892-495e-b3b3-8aa6b788bfdb.jpg)
 
 ![model](https://user-images.githubusercontent.com/123817356/221174289-93ede22c-594f-44e3-bc30-14c425f19665.jpg)
-7356/221174269-57104799-29bb-4d48-9d7c-cb4592e10323.jpg)
 
 
 ## Data Analysis 
