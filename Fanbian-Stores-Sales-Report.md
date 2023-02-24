@@ -1,4 +1,4 @@
-# Fanbian Stores Sales Report
+# Fanbian Stores Sales Report 
 ## Introduction 
 The Fanbian Store Sales Report was analyzed using Microsoft Power BI, Excel and Powerpoint. 
 
